@@ -9,7 +9,7 @@ function consumirApi() {
 
 function mostrarPersonajes(personajes) {
     const contenedor = document.getElementById('personajes-container');
-    contenedor.innerHTML = ''; // Limpia el contenedor antes de agregar nuevos
+    contenedor.innerHTML = '';
     personajes.forEach(personaje => {
         const card = document.createElement('div');
         card.classList.add('personaje-card');
